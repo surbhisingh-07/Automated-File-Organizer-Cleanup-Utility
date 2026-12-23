@@ -59,7 +59,7 @@ Directories like `Downloads` quickly accumulate mixed PDFs, images, videos, arch
 ## Project Folder Structure
 
 ```text
-Task_3_File_Organizer/
+Automated-File-Organizer-Cleanup-Utility/
 ├── organizer.py        # Main modular utility and interactive CLI
 ├── organizer.log       # Runtime log file (generated on run; ignored by Git)
 ├── README.md           # Project documentation
@@ -77,9 +77,10 @@ Task_3_File_Organizer/
    ```bash
    python --version
    ```
-2. Navigate into the project directory:
+2. Clone the repository and navigate into the project directory:
    ```bash
-   cd Task_3_File_Organizer
+   git clone https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility.git
+   cd Automated-File-Organizer-Cleanup-Utility
    ```
 3. No extra packages are required. You can still inspect `requirements.txt` for details.
 
@@ -87,7 +88,7 @@ Task_3_File_Organizer/
 
 ## How to Run
 
-Execute the program from inside `Task_3_File_Organizer/`:
+Execute the program from the repository root:
 
 ```bash
 python organizer.py
@@ -181,13 +182,13 @@ Archives: 1
 Code: 1
 Others: 1
 
-Log file: C:\path\to\Task_3_File_Organizer\organizer.log
+Log file: C:\path\to\Automated-File-Organizer-Cleanup-Utility\organizer.log
 ```
 
 ---
 
 ## Author
 
-- **Name:** `[Your Name]`
+- **Name:** Surbhi Singh
 - **Internship:** Datheon Python Programming Internship — Task 3
-- **GitHub:** `[https://github.com/your-username]`
+- **GitHub:** https://github.com/surbhisingh-07
