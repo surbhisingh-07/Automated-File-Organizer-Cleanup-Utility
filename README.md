@@ -2,7 +2,20 @@
 
 **Datheon Python Programming Internship — Task 3**
 
+[![Live Web Demo](https://img.shields.io/badge/Live%20Demo-Vercel-1d4ed8?style=for-the-badge)](https://automated-file-organizer-cleanup-ut.vercel.app)
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open%20in-Codespaces-181717?style=for-the-badge&logo=github)](https://codespaces.new/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility)
+
+### Direct Web Links
+
+- **Live Web Demo (Interactive Browser Preview):** https://automated-file-organizer-cleanup-ut.vercel.app
+- **GitHub Repository:** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility
+- **Source Code (`organizer.py`):** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/organizer.py
+- **Unit Tests (`tests/test_organizer.py`):** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/tests/test_organizer.py
+- **Open in GitHub Codespaces (Run Python in Browser):** https://codespaces.new/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility
+
 A safe, modular, console-based Python 3 automation utility that scans cluttered directories (such as the Windows `Downloads` folder), classifies files by extension, dynamically creates category folders, prevents duplicate overwrites through automatic renaming, previews changes in dry-run mode, logs every action to `organizer.log`, and prints a formatted execution summary.
+
+> **Interactive Web Demo:** Try the [live web demo](https://automated-file-organizer-cleanup-ut.vercel.app) to test extension categorization, duplicate renaming, dry-run previews, simulated `PermissionError` handling, and downloadable `organizer.log` output directly in your browser (100% client-side; no files are uploaded or modified on disk). For real file organization, run `python organizer.py` locally or in Codespaces.
 
 ---
 
@@ -62,11 +75,16 @@ Directories like `Downloads` quickly accumulate mixed PDFs, images, videos, arch
 Automated-File-Organizer-Cleanup-Utility/
 ├── organizer.py        # Main modular utility and interactive CLI
 ├── organizer.log       # Runtime log file (generated on run; ignored by Git)
-├── README.md           # Project documentation
+├── README.md           # Project documentation & direct web links
 ├── requirements.txt    # Dependency notes (standard library only)
+├── vercel.json         # Static deployment config for the live web demo
 ├── .gitignore          # Ignores logs, caches, venvs, and temp test artifacts
-└── tests/
-    └── test_organizer.py   # Isolated unit tests covering core & edge cases
+├── tests/
+│   └── test_organizer.py   # Isolated unit tests covering core & edge cases
+└── web/
+    ├── index.html      # Interactive browser demo UI
+    ├── styles.css      # Responsive styling
+    └── app.js          # Client-side organizer simulator & log generator
 ```
 
 ---
