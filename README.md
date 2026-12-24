@@ -8,10 +8,6 @@
 ### Direct Web Links
 
 - **Live Web Demo (Interactive Browser Preview):** https://automated-file-organizer-cleanup-ut.vercel.app
-- **GitHub Repository:** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility
-- **Source Code (`organizer.py`):** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/organizer.py
-- **Unit Tests (`tests/test_organizer.py`):** https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/tests/test_organizer.py
-- **Open in GitHub Codespaces (Run Python in Browser):** https://codespaces.new/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility
 
 A safe, modular, console-based Python 3 automation utility that scans cluttered directories (such as the Windows `Downloads` folder), classifies files by extension, dynamically creates category folders, prevents duplicate overwrites through automatic renaming, previews changes in dry-run mode, logs every action to `organizer.log`, and prints a formatted execution summary.
 
